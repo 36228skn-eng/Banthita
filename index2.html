@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>เว็บไซต์ความปลอดภัยบนโลกออนไลน์</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Tahoma,sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+}
+
+/* Header */
+header{
+    background:linear-gradient(90deg,#0d6efd,#084298);
+    color:#fff;
+    padding:20px 8%;
+}
+
+header h1{
+    font-size:34px;
+}
+
+header p{
+    margin-top:8px;
+    opacity:.9;
+}
+
+/* Navbar */
+nav{
+    background:#083b8a;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:18px 25px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+nav a:hover{
+    background:#0d6efd;
+}
+
+/* Hero */
+.hero{
+    text-align:center;
+    padding:70px 20px;
+    background:white;
+}
+
+.hero h2{
+    font-size:42px;
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:18px;
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.hero-btn{
+    margin-top:35px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    margin:10px;
+    text-decoration:none;
+    border-radius:8px;
+    background:#0d6efd;
+    color:white;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#084298;
+}
+
+.btn2{
+    background:#198754;
+}
+
+.btn2:hover{
+    background:#146c43;
+}
+
+/* Section */
+.section-title{
+    text-align:center;
+    margin-top:50px;
+    color:#083b8a;
+    font-size:30px;
+}
+
+.container{
+    width:90%;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.12);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:18px;
+}
+
+.card ul{
+    list-style:none;
+    padding:20px;
+}
+
+.card li{
+    margin:12px 0;
+}
+
+.card a{
+    text-decoration:none;
+    color:#333;
+}
+
+.card a:hover{
+    color:#0d6efd;
+}
+
+.more{
+    display:block;
+    text-align:center;
+    background:#f5f5f5;
+    padding:15px;
+    text-decoration:none;
+    color:#0d6efd;
+    font-weight:bold;
+}
+
+.more:hover{
+    background:#e8eefb;
+}
+
+/* Footer */
+footer{
+    margin-top:60px;
+    background:#083b8a;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+footer p{
+    margin:8px 0;
+}
+
+@media(max-width:768px){
+
+.hero h2{
+    font-size:30px;
+}
+
+header h1{
+    font-size:26px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🛡 เว็บไซต์ความปลอดภัยบนโลกออนไลน์</h1>
+
+<p>เรียนรู้ ป้องกัน และรับมือภัยไซเบอร์อย่างปลอดภัย</p>
+
+</header>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="danger.html">ภัยออนไลน์ใกล้ตัว</a>
+
+<a href="protect.html">วิธีป้องกันตัวเอง</a>
+
+<a href="help.html">ศูนย์ช่วยเหลือ</a>
+
+<a href="about.html">เกี่ยวกับเรา</a>
+
+</nav>
+
+<section class="hero">
+
+<h2>ยินดีต้อนรับ</h2>
+
+<p>
+
+เว็บไซต์นี้รวบรวมความรู้เกี่ยวกับภัยออนไลน์
+วิธีป้องกันภัยไซเบอร์ เทคนิคการใช้อินเทอร์เน็ตอย่างปลอดภัย
+รวมถึงช่องทางแจ้งเหตุและขอความช่วยเหลือจากหน่วยงานที่เกี่ยวข้อง
+
+</p>
+
+<div class="hero-btn">
+
+<a class="btn" href="danger.html">เริ่มเรียนรู้</a>
+
+<a class="btn btn2" href="help.html">แจ้งเหตุออนไลน์</a>
+
+</div>
+
+</section>
+
+<h2 class="section-title">หมวดหมู่ความรู้</h2>
+
+<div class="container">
+
+<div class="card">
+
+<h3>📌 ภัยออนไลน์ใกล้ตัว</h3>
+
+<ul>
+
+<li><a href="https://www.antifakenewscenter.com">ข่าวปลอม (Fake News)</a></li>
+
+<li><a href="https://www.thaipoliceonline.go.th">ลิงก์ดูดเงิน / เว็บไซต์ปลอม</a></li>
+
+<li><a href="https://www.etda.or.th
+">การแกล้งกันบนโลกออนไลน์</a></li>
+
+</ul>
+
+<a class="more" href="danger.html">
+อ่านเพิ่มเติม →
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>🛡 วิธีป้องกันตัวเอง</h3>
+
+<ul>
+
+<li><a href="https://www.ncsa.or.th
+">การป้องกันระบบ</a></li>
+
+<li><a href="https://www.ncsa.or.th
+">การตั้งรหัสผ่านที่ปลอดภัย</a></li>
+
+<li><a href="https://www.etda.or.th
+">การอัปเดตและตั้งค่าสิทธิ์แอป</a></li>
+
+</ul>
+
+<a class="more" href="protect.html">
+อ่านเพิ่มเติม →
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>🚨 ศูนย์ช่วยเหลือและแจ้งเหตุ</h3>
+
+<ul>
+
+<li><a href="behavior.html">การป้องกันพฤติกรรมเสี่ยง</a></li>
+
+<li><a href="fake-link.html">รู้ทันลิงก์ปลอม</a></li>
+
+<li><a href="report.html">แจ้งความออนไลน์</a></li>
+
+<li><a href="hotline.html">สายด่วนให้คำปรึกษา</a></li>
+
+</ul>
+
+<a class="more" href="help.html">
+อ่านเพิ่มเติม →
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>👨‍💻 เกี่ยวกับเรา</h3>
+
+<ul>
+
+<li><a href="about.html">ข้อมูลผู้จัดทำ</a></li>
+
+<li><a href="contact.html">ติดต่อเรา</a></li>
+
+</ul>
+
+<a class="more" href="about.html">
+เกี่ยวกับเว็บไซต์ →
+</a>
+
+</div>
+
+</div>
+
+<footer>
+
+<h3>เว็บไซต์ความปลอดภัยบนโลกออนไลน์</h3>
+
+<p>
+โครงงานพัฒนาเว็บไซต์เพื่อให้ความรู้ด้านความปลอดภัยไซเบอร์
+</p>
+
+<p>
+© 2026 All Rights Reserved
+</p>
+
+</footer>
+
+</body>
+</html>
